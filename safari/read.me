@@ -1,0 +1,15 @@
+3. Come installarla su Safari (macOS)
+
+La procedura richiede Xcode:
+
+1. Apri il Terminale su macOS.
+2. Esegui il converter di Apple puntando alla cartella `safari`:
+
+   xcrun safari-web-extension-converter /percorso/al/progetto/jwtsniffer/safari --project-location /percorso/output --app-name "JWTSniffer Safari"
+
+3. Apri il progetto generato in Xcode, imposta Team/Signing e avvia l'app host.
+4. In Safari: Impostazioni > Estensioni, abilita l'estensione.
+
+Note:
+- Il converter genera una app macOS + estensione Safari Web Extension.
+- Se modifichi i file nella cartella `safari`, riesegui il converter o sincronizza nel progetto Xcode.
